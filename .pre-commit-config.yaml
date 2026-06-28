@@ -1,0 +1,22 @@
+# Run `pre-commit install` once, then these hooks run on every commit.
+# Update hook versions with `pre-commit autoupdate`.
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: check-added-large-files
+        args: ["--maxkb=5000"]   # block accidental >5 MB binaries (bags/GIFs/npz are git-ignored)
+      - id: mixed-line-ending
+        args: ["--fix=lf"]
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.8.4
+    hooks:
+      - id: ruff          # lint (with autofix)
+        args: ["--fix"]
+      - id: ruff-format   # format

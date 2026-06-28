@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use Subterra in your research, please cite it as below."
+title: "Subterra: A LiDAR-Validated Benchmark for GNSS-Denied Tunnel Navigation in MuJoCo"
+abstract: >-
+  Subterra is an open-source, LiDAR-validated simulation benchmark for
+  GNSS-denied navigation in underground rail tunnels. A ~351 m shield-tunnel
+  MuJoCo environment is reconstructed directly from real LiDAR and odometry pose
+  logs, validated against the source point cloud (2.46 cm mean surface error,
+  0.72 occupancy IoU across 199 metrics), and shipped with a GNSS-denied
+  reinforcement-learning task that standard algorithms (PPO) can solve.
+type: software
+authors:
+  - given-names: Badrikanath
+    family-names: Praharaj
+    email: badrikanath.praharaj@gmail.com
+version: 0.1.0
+date-released: "2026-06-28"
+license: CC-BY-4.0
+repository-code: "https://github.com/Badri1401/Tunnel_RSS"
+url: "https://github.com/Badri1401/Tunnel_RSS"
+keywords:
+  - robotics
+  - mujoco
+  - lidar
+  - tunnel
+  - reinforcement-learning
+  - gnss-denied
+  - navigation
+  - benchmark
+  - simulation
