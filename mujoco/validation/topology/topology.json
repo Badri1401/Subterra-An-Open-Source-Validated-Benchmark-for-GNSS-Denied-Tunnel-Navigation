@@ -1,0 +1,73 @@
+{
+  "feature_group": "topology",
+  "per_shell": {
+    "wall_inner": {
+      "n_vertices": 31770,
+      "n_edges": 95130,
+      "n_faces": 63360,
+      "n_components": 1,
+      "n_boundary_edges": 180,
+      "n_boundary_loops": 2,
+      "n_manifold_edges": 94950,
+      "n_nonmanifold_edges": 0,
+      "manifold_pct": 99.81078524124882,
+      "n_degenerate": 0,
+      "n_duplicate_faces": 0,
+      "euler_characteristic": 0,
+      "watertight": false
+    },
+    "wall_outer": {
+      "n_vertices": 31770,
+      "n_edges": 95130,
+      "n_faces": 63360,
+      "n_components": 1,
+      "n_boundary_edges": 180,
+      "n_boundary_loops": 2,
+      "n_manifold_edges": 94950,
+      "n_nonmanifold_edges": 0,
+      "manifold_pct": 99.81078524124882,
+      "n_degenerate": 0,
+      "n_duplicate_faces": 0,
+      "euler_characteristic": 0,
+      "watertight": false
+    },
+    "floor": {
+      "n_vertices": 1412,
+      "n_edges": 4230,
+      "n_faces": 2820,
+      "n_components": 1,
+      "n_boundary_edges": 0,
+      "n_boundary_loops": 0,
+      "n_manifold_edges": 4230,
+      "n_nonmanifold_edges": 0,
+      "manifold_pct": 100.0,
+      "n_degenerate": 0,
+      "n_duplicate_faces": 0,
+      "euler_characteristic": 2,
+      "watertight": true
+    },
+    "sleeper": {
+      "n_vertices": 40,
+      "n_edges": 114,
+      "n_faces": 76,
+      "n_components": 1,
+      "n_boundary_edges": 0,
+      "n_boundary_loops": 0,
+      "n_manifold_edges": 114,
+      "n_nonmanifold_edges": 0,
+      "manifold_pct": 100.0,
+      "n_degenerate": 0,
+      "n_duplicate_faces": 0,
+      "euler_characteristic": 2,
+      "watertight": true
+    }
+  },
+  "T3.inner_manifold_pct": 99.81078524124882,
+  "T1.inner_components": 1,
+  "T2.inner_boundary_loops": 2,
+  "T4.inner_degenerate": 0,
+  "T4.inner_duplicate_faces": 0,
+  "T6.inner_euler": 0,
+  "topology.score_pct": 100.0,
+  "topology.status": "PASS"
+}

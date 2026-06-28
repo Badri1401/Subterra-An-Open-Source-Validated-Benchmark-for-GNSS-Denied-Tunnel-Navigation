@@ -1,0 +1,40 @@
+{
+  "feature_group": "xml_scene",
+  "S1.geom_count_by_class": {
+    "": 1,
+    "mesh": 4,
+    "box": 3,
+    "capsule": 4,
+    "sleeper": 586,
+    "fastener_base": 2344,
+    "fastener_clip": 2344,
+    "rail_foot": 704,
+    "rail_head": 704
+  },
+  "S2.sleeper_count": 586,
+  "S2.sleeper_spacing_m": 0.5994866800927827,
+  "S3.fasteners_per_sleeper": 8.0,
+  "S4.rail_segments_per_sleeper": 1.2013651877133107,
+  "S5.led_count": 1406,
+  "S5.led_spacing_mean_m": 0.24999180925024492,
+  "S6.assets_resolve": true,
+  "S7.duplicate_geom_names": 0,
+  "S7.duplicate_site_names": 0,
+  "S8.compiles": true,
+  "S8.compile_msg": "ngeom=6688 nmesh=4 nmat=11 nlight=4",
+  "F1.center_err_m": 0.11275753013176516,
+  "F2.extent_err_m": 125.97778889917157,
+  "F3.start_err_m": 5.630275305638424e-05,
+  "F4.n_axis_markers": 3,
+  "checks": {
+    "S3_fasteners_per_sleeper_ok": true,
+    "S6_assets_ok": true,
+    "S7_names_unique": true,
+    "S8_compiles": true,
+    "F1_center_ok": true,
+    "F3_start_ok": true,
+    "F4_axes_ok": true
+  },
+  "xml_scene.score_pct": 100.0,
+  "xml_scene.status": "PASS"
+}

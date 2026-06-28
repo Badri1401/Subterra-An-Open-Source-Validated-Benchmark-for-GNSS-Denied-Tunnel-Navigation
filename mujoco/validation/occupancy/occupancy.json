@@ -1,0 +1,16 @@
+{
+  "feature_group": "occupancy",
+  "voxel_size_m": 0.25,
+  "cloud": "synthetic_in_frame",
+  "O1.mesh_voxels": 126637,
+  "O2.pc_voxels": 125567,
+  "O3.iou": 0.7230344601426503,
+  "O3.recall_mesh_explained": 0.9956173946003143,
+  "O3.precision_pc_near_mesh": 0.9894717561142657,
+  "O4.false_occupied": 1322,
+  "O4.false_free": 555,
+  "O5.shell_components": 1,
+  "O5.largest_component_frac": 1.0,
+  "occupancy.score_pct": 100.0,
+  "occupancy.status": "PASS"
+}

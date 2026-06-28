@@ -1,0 +1,12 @@
+{
+  "feature_group": "visibility",
+  "V1.mean_visible_ratio": 0.9818625000000001,
+  "V1.min_visible_ratio": 0.6428,
+  "V2.global_observability_pct": 99.94212962962963,
+  "V2.occluded_pct": 0.057870370370370364,
+  "V3.n_poses": 40,
+  "V3.rays_per_pose": 4000,
+  "V4.led_line_of_sight_pct": 83.58208955223881,
+  "visibility.score_pct": 100.0,
+  "visibility.status": "PASS"
+}

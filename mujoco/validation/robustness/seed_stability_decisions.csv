@@ -1,0 +1,10 @@
+detail,experiment,invariant,item
+WARN,projections,yes,STATUS
+PASS,xyz_structure,yes,STATUS
+PASS,pointcloud_quality,yes,STATUS
+PASS,pointcloud_coverage,yes,STATUS
+PASS,pointcloud_surface_error,yes,STATUS
+PASS,pointwise_validity,yes,STATUS
+PASS,pointcloud_regional,yes,STATUS
+PASS,registration_quality,yes,STATUS
+PASS,occupancy,yes,STATUS

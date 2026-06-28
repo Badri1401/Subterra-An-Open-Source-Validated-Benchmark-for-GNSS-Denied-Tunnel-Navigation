@@ -1,0 +1,12 @@
+{
+  "feature_group": "projections",
+  "P1.xy_coverage": 1.0,
+  "P2.xz_coverage": 1.0,
+  "P3.yz_coverage": 1.0,
+  "P4.mean_coverage": 1.0,
+  "P1.xy_hull_coverage": 0.7848304595537484,
+  "P2.xz_hull_coverage": 0.8668315083009537,
+  "P3.yz_hull_coverage": 0.7552518916766229,
+  "projection.score_pct": 100.0,
+  "projection.status": "PASS"
+}

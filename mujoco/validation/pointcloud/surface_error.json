@@ -1,0 +1,16 @@
+{
+  "feature_group": "pointcloud_surface_error",
+  "cloud": "synthetic_in_frame",
+  "metric": "exact point-to-triangle",
+  "Q7.mean_error_m": 0.024558981275170123,
+  "Q7.median_error_m": 0.009881049339409928,
+  "Q7.p95_error_m": 0.05693941986632287,
+  "Q7.rmse_m": 0.1216020078120483,
+  "Q7.max_error_m": 2.4589881558989197,
+  "Q7.within_tol_pct": 97.49857339043953,
+  "Q8.radius_median_m": 2.7187123529574526,
+  "Q8.radial_residual_mean_m": 0.30576855830222915,
+  "Q8.radial_residual_std_m": 0.3677571595951011,
+  "pointcloud_surface_error.score_pct": 100.0,
+  "pointcloud_surface_error.status": "PASS"
+}

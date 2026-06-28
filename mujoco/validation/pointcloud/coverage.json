@@ -1,0 +1,13 @@
+{
+  "feature_group": "pointcloud_coverage",
+  "cloud": "synthetic_in_frame",
+  "Q5.coverage_pct": 100.0,
+  "Q5.gap_pct": 0.0,
+  "Q5.n_theta_bins": 72,
+  "Q5.n_s_bins": 120,
+  "Q6.density_mean_per_m": 2723.6441611208606,
+  "Q6.density_cv": 0.1228517329128491,
+  "Q6.density_min_per_m": 846.1163720969432,
+  "pointcloud_coverage.score_pct": 100.0,
+  "pointcloud_coverage.status": "PASS"
+}

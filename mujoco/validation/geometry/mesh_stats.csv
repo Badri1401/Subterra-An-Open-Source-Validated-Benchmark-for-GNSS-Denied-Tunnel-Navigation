@@ -1,0 +1,5 @@
+aspect_p95,bbox_x,bbox_y,bbox_z,degenerate,duplicate_verts,edge_mean_m,mesh,n_faces,n_vertices,surface_area_m2
+6.29,25.73,350.78,13.35,0,0,0.7351,wall_inner,63360,31770,6039.291
+5.92,26.03,350.8,13.65,0,0,0.7392,wall_outer,63360,31770,6366.94
+5.16,24.07,350.68,8.32,0,0,1.7861,floor,2820,1412,2728.599
+12.84,0.3,1.95,0.07,0,0,0.2401,sleeper,76,40,1.397

@@ -1,0 +1,19 @@
+{
+  "feature_group": "pointwise_validity",
+  "cloud": "synthetic_in_frame",
+  "Q9.mean_validity": 95.72276732774634,
+  "Q9.valid_ge70_pct": 95.74013340105809,
+  "Q9.n_points": 956814,
+  "Q9.criterion_means": {
+    "s_err": 93.27376342583787,
+    "s_out": 99.70876998325528,
+    "s_den": 97.92177378753777
+  },
+  "Q9.weights": {
+    "s_err": 0.55,
+    "s_out": 0.2,
+    "s_den": 0.25
+  },
+  "pointwise_validity.score_pct": 95.72276732774634,
+  "pointwise_validity.status": "PASS"
+}

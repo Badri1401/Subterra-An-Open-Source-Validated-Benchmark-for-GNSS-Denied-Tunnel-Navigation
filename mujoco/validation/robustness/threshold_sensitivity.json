@@ -1,0 +1,63 @@
+{
+  "feature_group": "threshold_sensitivity",
+  "ts.n_experiments": 18,
+  "ts.n_baseline_pass": 15,
+  "ts.stringency_grid": [
+    -0.1,
+    -0.05,
+    0.0,
+    0.05,
+    0.1
+  ],
+  "ts.global_score_baseline": 97.07220024810726,
+  "ts.global_score_at_minus10pct": 98.18537484810813,
+  "ts.global_score_at_plus10pct": 95.93123099169907,
+  "ts.global_score_drop_at_plus10pct": 1.140969256408198,
+  "ts.nearest_status_flip_stringency": 0.05,
+  "ts.n_verdicts_stable_full_grid": 17,
+  "ts.frac_verdicts_stable_full_grid": 0.9444444444444444,
+  "ts.verdict_flips": [
+    {
+      "group": "track_furniture",
+      "baseline": "WARN",
+      "to": "PASS",
+      "at_stringency": -0.1
+    },
+    {
+      "group": "track_furniture",
+      "baseline": "WARN",
+      "to": "FAIL",
+      "at_stringency": 0.05
+    }
+  ],
+  "ts.n_fail_baseline": 0,
+  "ts.most_sensitive_experiments": [
+    {
+      "group": "track_furniture",
+      "score_per_unit_stringency": -239.99999999999991
+    },
+    {
+      "group": "pointwise_validity",
+      "score_per_unit_stringency": -2.8699870371052976
+    },
+    {
+      "group": "pointcloud_regional",
+      "score_per_unit_stringency": -1.7975467359112708e-13
+    },
+    {
+      "group": "global_geometry",
+      "score_per_unit_stringency": -8.987733679556354e-14
+    },
+    {
+      "group": "cross_section",
+      "score_per_unit_stringency": -8.987733679556354e-14
+    }
+  ],
+  "ts.baseline_xcheck_ok": true,
+  "ts.baseline_xcheck_detail": [],
+  "threshold_sensitivity.score_pct": 100.0,
+  "threshold_sensitivity.status": "PASS",
+  "pass.baseline_matches_disk": true,
+  "pass.pass_verdicts_robust_within_5pct": true,
+  "pass.no_pass_verdict_lost_within_10pct": true
+}

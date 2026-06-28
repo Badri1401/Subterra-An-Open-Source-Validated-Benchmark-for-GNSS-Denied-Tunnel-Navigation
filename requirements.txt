@@ -1,0 +1,19 @@
+# Core dependencies for Subterra, pinned to a known-good environment (Python 3.10).
+# For a lighter install, use the extras in pyproject.toml instead:
+#   pip install -e ".[sim]"   # tunnel reconstruction + validation
+#   pip install -e ".[rl]"    # RL benchmark (oracle + GNSS-denied agents)
+
+numpy==2.2.6
+matplotlib==3.10.9
+
+# Tunnel reconstruction + validation
+mujoco==3.8.1
+scipy==1.15.3
+trimesh==4.12.2
+rosbags==0.11.2
+
+# Reinforcement-learning benchmark
+gymnasium==1.2.3
+stable-baselines3==2.8.0
+pandas==2.3.3
+torch==2.12.0

@@ -1,0 +1,29 @@
+{
+  "feature_group": "pointcloud_quality",
+  "Q1.n_points": 238967,
+  "Q1.median_spacing_m": 0.04057086305868238,
+  "Q1.voxel_claim_m": 0.05,
+  "Q2.pc_extent_m": [
+    2.75,
+    5.65,
+    6.35
+  ],
+  "Q2.mesh_extent_m": [
+    25.73,
+    350.78,
+    13.35
+  ],
+  "Q2.z_extent_ratio": 0.47610370725127776,
+  "Q2.long_extent_ratio": 0.018113811595422444,
+  "Q2.registrable": false,
+  "Q2.note": "provided cloud is a near-field-slab odometry accumulation; NOT rigidly registrable to the mesh (z-extent ratio 0.5). Geometry agreement is validated on a synthetic in-frame cloud.",
+  "Q3.outlier_pct": 0.420141693204501,
+  "Q3.knn_mean_m": 0.05106295145534872,
+  "Q4.has_intensity": true,
+  "Q4.intensity_mean": 32.77091397556985,
+  "Q4.intensity_std": 20.93190390764349,
+  "Q11.roughness_median_m": 0.021509464647354593,
+  "Q11.roughness_p95_m": 0.027625779140461576,
+  "pointcloud_quality.score_pct": 100.0,
+  "pointcloud_quality.status": "PASS"
+}

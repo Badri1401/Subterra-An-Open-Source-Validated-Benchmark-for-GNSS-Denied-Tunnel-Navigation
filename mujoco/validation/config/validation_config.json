@@ -1,0 +1,81 @@
+{
+  "_description": "Single source of truth for ALL thresholds, sampling rates, tolerances, and assumptions used by the validation suite. Edit here, never inside scripts.",
+  "_units": "All distances in meters, all angles in radians unless explicitly noted.",
+
+  "paths": {
+    "mujoco_root":         "..",
+    "xml":                 "../tunnel.xml",
+    "centerline_csv":      "../tunnel_centerline.csv",
+    "wall_inner_obj":      "../tunnel_wall_inner.obj",
+    "wall_outer_obj":      "../tunnel_wall_outer.obj",
+    "floor_obj":           "../tunnel_floor.obj",
+    "sleeper_obj":         "../sleeper.obj",
+    "pointcloud_npz":      "../extracted/pointcloud_sensor.npz",
+    "cross_section_npz":   "../extracted/cross_section_profile.npz",
+    "metadata_json":       "../extracted/metadata.json",
+    "wall_texture_png":    "../extracted/wall_texture.png",
+    "floor_texture_png":   "../extracted/floor_reflectivity.png"
+  },
+
+  "tunnel_nominal": {
+    "_source": "extracted/metadata.json::cross_section",
+    "diameter_m":           5.6529998779296875,
+    "height_z_m":           6.361000061035156,
+    "top_arch_radius_m":    3.0263328552246094,
+    "floor_z_below_sensor_m": -2.436000108718872,
+    "wall_thickness_m":     0.15,
+    "floor_thickness_m":    0.2,
+    "rail_gauge_m":         1.435,
+    "rail_radius_m":        0.035,
+    "rail_height_above_floor_m": 0.05,
+    "centerline_step_m":    1.0,
+    "mesh_polygonal_sides": 24
+  },
+
+  "sampling": {
+    "centerline_resample_step_m":          0.5,
+    "cross_section_count":                 200,
+    "cross_section_slice_thickness_m":     0.05,
+    "ray_directions_per_pose":             64,
+    "visibility_pose_count":               40,
+    "voxel_size_m":                        0.25,
+    "fine_voxel_size_m":                   0.10,
+    "pointcloud_subsample_max":            200000
+  },
+
+  "thresholds": {
+    "centerline_smoothness_max_curvature_1pm": 0.5,
+    "centerline_consecutive_jump_max_m":       2.0,
+    "width_consistency_cv_max":                0.05,
+    "height_consistency_cv_max":                0.05,
+    "circularity_pass_pct":                    0.95,
+    "cross_section_radius_residual_max_m":     0.15,
+    "wall_thickness_tolerance_m":              0.02,
+    "rail_gauge_tolerance_m":                  0.01,
+    "sleeper_spacing_cv_max":                  0.05,
+    "min_traversable_width_m":                 2.5,
+    "min_traversable_height_m":                2.0,
+    "pointcloud_surface_error_pass_m":         0.10,
+    "pointcloud_outlier_zscore":               3.0,
+    "pointcloud_density_uniformity_cv_max":    0.50,
+    "occupancy_iou_pass":                      0.50,
+    "visibility_pass_pct":                     0.85,
+    "manifold_self_intersection_max_pct":      0.01,
+    "duplicate_vertex_tolerance_m":            1.0e-6,
+    "degenerate_triangle_area_min_m2":         1.0e-9
+  },
+
+  "viz": {
+    "dpi":                  140,
+    "figure_size":          [10, 6],
+    "scatter_point_size":  0.5,
+    "cmap_diverging":     "RdYlGn",
+    "cmap_density":       "magma",
+    "cmap_error":         "viridis",
+    "wall_colour":        "#777777",
+    "floor_colour":       "#a08060",
+    "pc_colour":          "#3066be"
+  },
+
+  "rng_seed": 20260531
+}

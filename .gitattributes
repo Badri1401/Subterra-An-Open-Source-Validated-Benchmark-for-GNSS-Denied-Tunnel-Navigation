@@ -1,0 +1,27 @@
+# Normalize line endings for text files
+* text=auto eol=lf
+
+# Treat these as binary (no diff, no EOL conversion)
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.pdf  binary
+*.zip  binary
+*.npz  binary
+*.obj  binary
+*.bag  binary
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Git LFS guidance (optional)
+# ─────────────────────────────────────────────────────────────────────────────
+# The 4.2 GB source rosbag (dataset/Shield_tunnel1_gamma-001.bag) is gitignored
+# because it exceeds GitHub's 100 MB per-file limit. If you would rather version
+# it via Git LFS instead of an external download, run:
+#
+#   git lfs install
+#   git lfs track "*.bag"
+#   # then remove the "*.bag" line from .gitignore and:
+#   git add .gitattributes dataset/Shield_tunnel1_gamma-001.bag
+#
+# Note GitHub LFS has its own storage/bandwidth quotas.

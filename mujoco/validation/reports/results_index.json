@@ -1,0 +1,131 @@
+{
+  "global_score": 97.07220024810726,
+  "n_experiments": 18,
+  "n_pass": 15,
+  "n_warn": 3,
+  "n_fail": 0,
+  "experiments": [
+    {
+      "group": "projections",
+      "file": "2d_validation/projections.json",
+      "score": 94.38877880514998,
+      "status": "WARN"
+    },
+    {
+      "group": "xyz_structure",
+      "file": "3d_validation/xyz_structure.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "track_furniture",
+      "file": "collision/collision_clearance.json",
+      "score": 80.22727272727272,
+      "status": "WARN"
+    },
+    {
+      "group": "cross_section",
+      "file": "geometry/cross_sections.json",
+      "score": 98.62745227242849,
+      "status": "PASS"
+    },
+    {
+      "group": "global_geometry",
+      "file": "geometry/global_geometry.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "mesh_integrity",
+      "file": "geometry/mesh_integrity.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "occupancy",
+      "file": "occupancy/occupancy.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "pointcloud_coverage",
+      "file": "pointcloud/coverage.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "pointwise_validity",
+      "file": "pointcloud/pointwise_validity.json",
+      "score": 95.72276732774634,
+      "status": "PASS"
+    },
+    {
+      "group": "pointcloud_quality",
+      "file": "pointcloud/quality.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "pointcloud_regional",
+      "file": "pointcloud/regional.json",
+      "score": 98.33333333333334,
+      "status": "PASS"
+    },
+    {
+      "group": "registration_quality",
+      "file": "pointcloud/registration_quality.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "pointcloud_surface_error",
+      "file": "pointcloud/surface_error.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "textures",
+      "file": "textures/textures.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "topology",
+      "file": "topology/topology.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "traversability",
+      "file": "traversability/traversability.json",
+      "score": 80.0,
+      "status": "WARN"
+    },
+    {
+      "group": "visibility",
+      "file": "visibility/visibility.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "xml_scene",
+      "file": "xml_scene/xml_scene.json",
+      "score": 100.0,
+      "status": "PASS"
+    }
+  ],
+  "robustness": [
+    {
+      "group": "threshold_sensitivity",
+      "file": "robustness/threshold_sensitivity.json",
+      "score": 100.0,
+      "status": "PASS"
+    },
+    {
+      "group": "seed_stability",
+      "file": "robustness/seed_stability.json",
+      "score": 100.0,
+      "status": "PASS"
+    }
+  ]
+}

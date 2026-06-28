@@ -1,0 +1,17 @@
+{
+  "feature_group": "registration_quality",
+  "Q13.n_perturbations": 5,
+  "Q13.n_recovered": 5,
+  "Q13.max_recovery_rmse_m": 0.1352,
+  "Q13.mean_recovery_rmse_m": 0.1352,
+  "Q13.provided_cloud": {
+    "z_extent_ratio": 0.47610370725127776,
+    "long_extent_ratio": 0.018113811595422444,
+    "curve_rmse_m": 99.904,
+    "icp_rmse_m": 0.628,
+    "residual_to_surface_m": 0.469,
+    "registrable": false
+  },
+  "registration_quality.score_pct": 100.0,
+  "registration_quality.status": "PASS"
+}

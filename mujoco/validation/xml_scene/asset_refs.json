@@ -1,0 +1,8 @@
+{
+  "tunnel_wall_outer.obj": true,
+  "tunnel_wall_inner.obj": true,
+  "tunnel_floor.obj": true,
+  "sleeper.obj": true,
+  "extracted/wall_texture.png": true,
+  "extracted/floor_reflectivity.png": true
+}

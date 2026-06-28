@@ -1,0 +1,31 @@
+{
+  "feature_group": "track_furniture",
+  "X1.gauge_mean_m": 1.4350002351313176,
+  "X1.gauge_std_m": 2.736794104411856e-05,
+  "X1.gauge_pass_pct": 100.0,
+  "X1.head_separation_mean_m": 1.5050002351313176,
+  "X2.sleeper_count": 586,
+  "X2.sleeper_spacing_mean_m": 0.6000089157649534,
+  "X2.sleeper_spacing_cv": 0.008186918011394153,
+  "X3.fastener_counts": {
+    "L_in_base": 586,
+    "L_out_base": 586,
+    "R_in_base": 586,
+    "R_out_base": 586,
+    "L_in_clip": 586,
+    "L_out_clip": 586,
+    "R_in_clip": 586,
+    "R_out_clip": 586
+  },
+  "X3.base_per_sleeper": 4.0,
+  "X3.clip_per_sleeper": 4.0,
+  "X4.rail_height_mean_m": 0.38136957102272717,
+  "X4.rail_height_std_m": 0.08673450749973868,
+  "X5.track_offset_mean_m": 1.8593435245066126,
+  "X5.track_offset_max_m": 1.8596647140617433,
+  "collision.sleeper_half_len_m": 0.9725,
+  "collision.bore_half_width_m": 2.8264999389648438,
+  "collision.fit_margin_m": 1.8539999389648436,
+  "collision.score_pct": 100.0,
+  "collision.status": "PASS"
+}

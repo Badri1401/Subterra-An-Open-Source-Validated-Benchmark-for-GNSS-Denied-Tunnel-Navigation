@@ -1,0 +1,1347 @@
+[
+  {
+    "experiment": "projections",
+    "metric": "feature_group",
+    "value": "projections"
+  },
+  {
+    "experiment": "projections",
+    "metric": "P1.xy_coverage",
+    "value": 0.7848304595537484
+  },
+  {
+    "experiment": "projections",
+    "metric": "P2.xz_coverage",
+    "value": 0.8668315083009537
+  },
+  {
+    "experiment": "projections",
+    "metric": "P3.yz_coverage",
+    "value": 0.7552518916766229
+  },
+  {
+    "experiment": "projections",
+    "metric": "P4.mean_coverage",
+    "value": 0.8023046198437749
+  },
+  {
+    "experiment": "projections",
+    "metric": "projection.score_pct",
+    "value": 94.38877880514998
+  },
+  {
+    "experiment": "projections",
+    "metric": "projection.status",
+    "value": "WARN"
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "feature_group",
+    "value": "xyz_structure"
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "D1.shell_voxel_count",
+    "value": 106028
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "D1.voxel_size_m",
+    "value": 0.25
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "D2.free_volume_m3",
+    "value": 7998.369305487232
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "D3.clearance_min_m",
+    "value": 2.268500253040568
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "D3.clearance_median_m",
+    "value": 2.271178727196151
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "D5.knn_outlier_pct",
+    "value": 0.0
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "D6.area_cv",
+    "value": 4.830931569021396e-06
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "D6.area_mean_m2",
+    "value": 23.11685445836883
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "xyz_structure.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "xyz_structure",
+    "metric": "xyz_structure.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "feature_group",
+    "value": "track_furniture"
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X1.gauge_mean_m",
+    "value": 1.4250002351313176
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X1.gauge_std_m",
+    "value": 2.736794104411856e-05
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X1.gauge_pass_pct",
+    "value": 50.56818181818182
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X1.head_separation_mean_m",
+    "value": 1.5050002351313176
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X2.sleeper_count",
+    "value": 586
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X2.sleeper_spacing_mean_m",
+    "value": 0.6000089157649534
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X2.sleeper_spacing_cv",
+    "value": 0.008186918011394153
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X3.base_per_sleeper",
+    "value": 4.0
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X3.clip_per_sleeper",
+    "value": 4.0
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X4.rail_height_mean_m",
+    "value": 0.38136957102272717
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X4.rail_height_std_m",
+    "value": 0.08673450749973868
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X5.track_offset_mean_m",
+    "value": 1.8593435245066126
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "X5.track_offset_max_m",
+    "value": 1.8596647140617433
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "collision.sleeper_half_len_m",
+    "value": 0.9725
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "collision.bore_half_width_m",
+    "value": 2.8264999389648438
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "collision.fit_margin_m",
+    "value": 1.8539999389648436
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "collision.score_pct",
+    "value": 80.22727272727272
+  },
+  {
+    "experiment": "track_furniture",
+    "metric": "collision.status",
+    "value": "WARN"
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "feature_group",
+    "value": "cross_section"
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "n_slices",
+    "value": 200
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C1.radius_residual_mean_m",
+    "value": 0.18806592444650186
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C1.radius_residual_p95_m",
+    "value": 0.1880930673970445
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C2.circularity_mean",
+    "value": 0.9531961887993334
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C2.circularity_min",
+    "value": 0.9478464084078626
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C2.reference_circularity",
+    "value": 0.9326538804606286
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C2.circularity_match_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C3.width_mean_m",
+    "value": 5.227525850718401
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C3.width_cv",
+    "value": 2.2448840197403322e-05
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C4.height_mean_m",
+    "value": 5.351260358426021
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C4.height_cv",
+    "value": 2.1094364203649134e-05
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C5.area_mean_m2",
+    "value": 23.1166072171199
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C5.area_cv",
+    "value": 2.186262651780753e-05
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C6.centroid_offset_mean_m",
+    "value": 0.11290819807980304
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C6.centroid_offset_max_m",
+    "value": 0.16099609764087153
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C7.wall_thickness_mean_m",
+    "value": 0.15000000587367174
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C7.wall_thickness_std_m",
+    "value": 4.0712572692145175e-07
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "C8.symmetry_mean",
+    "value": 0.9455021700206927
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "pass.radius_residual_pct",
+    "value": 0.0
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "pass.circularity_match_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "cross_section.score_pct",
+    "value": 98.62745227242849
+  },
+  {
+    "experiment": "cross_section",
+    "metric": "cross_section.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "feature_group",
+    "value": "global_geometry"
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "n_centerline_points",
+    "value": 353
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "n_centerline_resampled",
+    "value": 704
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "geom.total_length_m",
+    "value": 351.29919453437066
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "geom.kappa_mean_1pm",
+    "value": 0.005984443534201068
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "geom.kappa_median_1pm",
+    "value": 0.004191143669674823
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "geom.kappa_p95_1pm",
+    "value": 0.01761830337176801
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "geom.kappa_max_1pm",
+    "value": 0.04015210106140216
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "geom.tau_p95_1pm",
+    "value": 0.0
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "geom.step_max_m",
+    "value": 1.0011604017910543
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "geom.step_mean_m",
+    "value": 0.9980090753817348
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "geom.step_cv",
+    "value": 0.044594067645915905
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "geom.slope_max_abs_rad",
+    "value": 0.05275043588050643
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "global_geometry.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "global_geometry.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "pass.median_kappa",
+    "value": true
+  },
+  {
+    "experiment": "global_geometry",
+    "metric": "pass.max_step",
+    "value": true
+  },
+  {
+    "experiment": "mesh_integrity",
+    "metric": "feature_group",
+    "value": "mesh_integrity"
+  },
+  {
+    "experiment": "mesh_integrity",
+    "metric": "M2.total_degenerate",
+    "value": 0
+  },
+  {
+    "experiment": "mesh_integrity",
+    "metric": "M3.total_duplicate_verts",
+    "value": 0
+  },
+  {
+    "experiment": "mesh_integrity",
+    "metric": "M9.wall_thickness_mean_m",
+    "value": 0.15000000918755285
+  },
+  {
+    "experiment": "mesh_integrity",
+    "metric": "M9.wall_thickness_std_m",
+    "value": 4.067018429672708e-07
+  },
+  {
+    "experiment": "mesh_integrity",
+    "metric": "M9.wall_thickness_err_m",
+    "value": 3.3095418418225086e-07
+  },
+  {
+    "experiment": "mesh_integrity",
+    "metric": "mesh_integrity.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "mesh_integrity",
+    "metric": "mesh_integrity.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "feature_group",
+    "value": "occupancy"
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "voxel_size_m",
+    "value": 0.25
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "cloud",
+    "value": "synthetic_in_frame"
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "O1.mesh_voxels",
+    "value": 126637
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "O2.pc_voxels",
+    "value": 125567
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "O3.iou",
+    "value": 0.7230344601426503
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "O3.recall_mesh_explained",
+    "value": 0.9956173946003143
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "O3.precision_pc_near_mesh",
+    "value": 0.9894717561142657
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "O4.false_occupied",
+    "value": 1322
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "O4.false_free",
+    "value": 555
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "O5.shell_components",
+    "value": 1
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "O5.largest_component_frac",
+    "value": 1.0
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "occupancy.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "occupancy",
+    "metric": "occupancy.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "feature_group",
+    "value": "pointcloud_coverage"
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "cloud",
+    "value": "synthetic_in_frame"
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "Q5.coverage_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "Q5.gap_pct",
+    "value": 0.0
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "Q5.n_theta_bins",
+    "value": 72
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "Q5.n_s_bins",
+    "value": 120
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "Q6.density_mean_per_m",
+    "value": 2723.6441611208606
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "Q6.density_cv",
+    "value": 0.1228517329128491
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "Q6.density_min_per_m",
+    "value": 846.1163720969432
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "pointcloud_coverage.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "pointcloud_coverage",
+    "metric": "pointcloud_coverage.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "pointwise_validity",
+    "metric": "feature_group",
+    "value": "pointwise_validity"
+  },
+  {
+    "experiment": "pointwise_validity",
+    "metric": "cloud",
+    "value": "synthetic_in_frame"
+  },
+  {
+    "experiment": "pointwise_validity",
+    "metric": "Q9.mean_validity",
+    "value": 95.72276732774634
+  },
+  {
+    "experiment": "pointwise_validity",
+    "metric": "Q9.valid_ge70_pct",
+    "value": 95.74013340105809
+  },
+  {
+    "experiment": "pointwise_validity",
+    "metric": "Q9.n_points",
+    "value": 956814
+  },
+  {
+    "experiment": "pointwise_validity",
+    "metric": "pointwise_validity.score_pct",
+    "value": 95.72276732774634
+  },
+  {
+    "experiment": "pointwise_validity",
+    "metric": "pointwise_validity.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "feature_group",
+    "value": "pointcloud_quality"
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q1.n_points",
+    "value": 238967
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q1.median_spacing_m",
+    "value": 0.04057086305868238
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q1.voxel_claim_m",
+    "value": 0.05
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q2.z_extent_ratio",
+    "value": 0.47610370725127776
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q2.long_extent_ratio",
+    "value": 0.018113811595422444
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q2.registrable",
+    "value": false
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q2.note",
+    "value": "provided cloud is a near-field-slab odometry accumulation; NOT rigidly registrable to the mesh (z-extent ratio 0.5). Geometry agreement is validated on a synthetic in-frame cloud."
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q3.outlier_pct",
+    "value": 0.420141693204501
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q3.knn_mean_m",
+    "value": 0.05106295145534872
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q4.has_intensity",
+    "value": true
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q4.intensity_mean",
+    "value": 32.77091397556985
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q4.intensity_std",
+    "value": 20.93190390764349
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q11.roughness_median_m",
+    "value": 0.021509464647354593
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "Q11.roughness_p95_m",
+    "value": 0.027625779140461576
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "pointcloud_quality.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "pointcloud_quality",
+    "metric": "pointcloud_quality.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "feature_group",
+    "value": "pointcloud_regional"
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "cloud",
+    "value": "synthetic_in_frame"
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "Q12.n_bands",
+    "value": 12
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "Q12.err_mean_cm_overall",
+    "value": 2.520833333333333
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "Q12.err_cross_band_cv",
+    "value": 0.9854843754138064
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "Q12.coverage_min_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "Q12.coverage_mean_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "Q12.density_cross_band_cv",
+    "value": 0.031050294920736493
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "Q12.worst_band",
+    "value": 0
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "pointcloud_regional.score_pct",
+    "value": 98.33333333333334
+  },
+  {
+    "experiment": "pointcloud_regional",
+    "metric": "pointcloud_regional.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "registration_quality",
+    "metric": "feature_group",
+    "value": "registration_quality"
+  },
+  {
+    "experiment": "registration_quality",
+    "metric": "Q13.n_perturbations",
+    "value": 5
+  },
+  {
+    "experiment": "registration_quality",
+    "metric": "Q13.n_recovered",
+    "value": 5
+  },
+  {
+    "experiment": "registration_quality",
+    "metric": "Q13.max_recovery_rmse_m",
+    "value": 0.1352
+  },
+  {
+    "experiment": "registration_quality",
+    "metric": "Q13.mean_recovery_rmse_m",
+    "value": 0.1352
+  },
+  {
+    "experiment": "registration_quality",
+    "metric": "registration_quality.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "registration_quality",
+    "metric": "registration_quality.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "feature_group",
+    "value": "pointcloud_surface_error"
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "cloud",
+    "value": "synthetic_in_frame"
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "metric",
+    "value": "exact point-to-triangle"
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "Q7.mean_error_m",
+    "value": 0.024558981275170123
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "Q7.median_error_m",
+    "value": 0.009881049339409928
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "Q7.p95_error_m",
+    "value": 0.05693941986632287
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "Q7.rmse_m",
+    "value": 0.1216020078120483
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "Q7.max_error_m",
+    "value": 2.4589881558989197
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "Q7.within_tol_pct",
+    "value": 97.49857339043953
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "Q8.radius_median_m",
+    "value": 2.7187123529574526
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "Q8.radial_residual_mean_m",
+    "value": 0.30576855830222915
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "Q8.radial_residual_std_m",
+    "value": 0.3677571595951011
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "pointcloud_surface_error.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "pointcloud_surface_error",
+    "metric": "pointcloud_surface_error.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "textures",
+    "metric": "feature_group",
+    "value": "textures"
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX1.wall_dtype",
+    "value": "uint8"
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX2.wall_luminance_mean",
+    "value": 170.01283919992332
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX2.wall_luminance_std",
+    "value": 28.767816925953973
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX3.floor_reflectance_mean",
+    "value": 140.02813720703125
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX3.floor_reflectance_std",
+    "value": 4.3905313654075355
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX4.ref_radius_mean_m",
+    "value": 2.7823471426963806
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX4.ref_radius_min_m",
+    "value": 2.341902256011963
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX4.ref_radius_max_m",
+    "value": 3.0263328552246094
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX5.empty_bins",
+    "value": 0
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX5.gap_pct",
+    "value": 0.0
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX6.ref_diameter_m",
+    "value": 5.564694285392761
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX6.meta_diameter_m",
+    "value": 5.6529998779296875
+  },
+  {
+    "experiment": "textures",
+    "metric": "TX6.diameter_consistency_m",
+    "value": 0.08830559253692627
+  },
+  {
+    "experiment": "textures",
+    "metric": "textures.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "textures",
+    "metric": "textures.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "topology",
+    "metric": "feature_group",
+    "value": "topology"
+  },
+  {
+    "experiment": "topology",
+    "metric": "T3.inner_manifold_pct",
+    "value": 99.81078524124882
+  },
+  {
+    "experiment": "topology",
+    "metric": "T1.inner_components",
+    "value": 1
+  },
+  {
+    "experiment": "topology",
+    "metric": "T2.inner_boundary_loops",
+    "value": 2
+  },
+  {
+    "experiment": "topology",
+    "metric": "T4.inner_degenerate",
+    "value": 0
+  },
+  {
+    "experiment": "topology",
+    "metric": "T4.inner_duplicate_faces",
+    "value": 0
+  },
+  {
+    "experiment": "topology",
+    "metric": "T6.inner_euler",
+    "value": 0
+  },
+  {
+    "experiment": "topology",
+    "metric": "topology.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "topology",
+    "metric": "topology.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "traversability",
+    "metric": "feature_group",
+    "value": "traversability"
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R1.width_min_m",
+    "value": 4.618242661701246
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R1.width_median_m",
+    "value": 4.664749541505994
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R2.height_min_m",
+    "value": 5.338154314433956
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R2.height_median_m",
+    "value": 5.343160079525768
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R3.n_bottlenecks",
+    "value": 0
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R3.bottleneck_pct",
+    "value": 0.0
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R4.min_turn_radius_m",
+    "value": 32.74571641267149
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R4.max_curvature_1pm",
+    "value": 0.04015210106140216
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R5.max_grade",
+    "value": 0.05275043588050643
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R5.max_grade_pct",
+    "value": 5.275043588050643
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R6.floor_roughness_m",
+    "value": 0.28902768807169416
+  },
+  {
+    "experiment": "traversability",
+    "metric": "R6.floor_step_max_m",
+    "value": 0.23318246505351148
+  },
+  {
+    "experiment": "traversability",
+    "metric": "pass.width_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "traversability",
+    "metric": "pass.height_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "traversability",
+    "metric": "traversability.score_pct",
+    "value": 80.0
+  },
+  {
+    "experiment": "traversability",
+    "metric": "traversability.status",
+    "value": "WARN"
+  },
+  {
+    "experiment": "visibility",
+    "metric": "feature_group",
+    "value": "visibility"
+  },
+  {
+    "experiment": "visibility",
+    "metric": "V1.mean_visible_ratio",
+    "value": 0.9818625000000001
+  },
+  {
+    "experiment": "visibility",
+    "metric": "V1.min_visible_ratio",
+    "value": 0.6428
+  },
+  {
+    "experiment": "visibility",
+    "metric": "V2.global_observability_pct",
+    "value": 99.94212962962963
+  },
+  {
+    "experiment": "visibility",
+    "metric": "V2.occluded_pct",
+    "value": 0.057870370370370364
+  },
+  {
+    "experiment": "visibility",
+    "metric": "V3.n_poses",
+    "value": 40
+  },
+  {
+    "experiment": "visibility",
+    "metric": "V3.rays_per_pose",
+    "value": 4000
+  },
+  {
+    "experiment": "visibility",
+    "metric": "V4.led_line_of_sight_pct",
+    "value": 83.58208955223881
+  },
+  {
+    "experiment": "visibility",
+    "metric": "visibility.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "visibility",
+    "metric": "visibility.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "feature_group",
+    "value": "xml_scene"
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S2.sleeper_count",
+    "value": 586
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S2.sleeper_spacing_m",
+    "value": 0.5994866800927827
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S3.fasteners_per_sleeper",
+    "value": 8.0
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S4.rail_segments_per_sleeper",
+    "value": 1.2013651877133107
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S5.led_count",
+    "value": 1406
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S5.led_spacing_mean_m",
+    "value": 0.24999180925024492
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S6.assets_resolve",
+    "value": true
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S7.duplicate_geom_names",
+    "value": 0
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S7.duplicate_site_names",
+    "value": 0
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S8.compiles",
+    "value": true
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "S8.compile_msg",
+    "value": "ngeom=6688 nmesh=4 nmat=11 nlight=4"
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "F1.center_err_m",
+    "value": 0.11275753013176516
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "F2.extent_err_m",
+    "value": 125.97778889917157
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "F3.start_err_m",
+    "value": 5.630275305638424e-05
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "F4.n_axis_markers",
+    "value": 3
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "xml_scene.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "xml_scene",
+    "metric": "xml_scene.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "feature_group",
+    "value": "threshold_sensitivity"
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.n_experiments",
+    "value": 18
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.n_baseline_pass",
+    "value": 15
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.global_score_baseline",
+    "value": 97.07220024810726
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.global_score_at_minus10pct",
+    "value": 98.18537484810813
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.global_score_at_plus10pct",
+    "value": 95.93123099169907
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.global_score_drop_at_plus10pct",
+    "value": 1.140969256408198
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.nearest_status_flip_stringency",
+    "value": 0.05
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.n_verdicts_stable_full_grid",
+    "value": 17
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.frac_verdicts_stable_full_grid",
+    "value": 0.9444444444444444
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.n_fail_baseline",
+    "value": 0
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "ts.baseline_xcheck_ok",
+    "value": true
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "threshold_sensitivity.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "threshold_sensitivity.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "pass.baseline_matches_disk",
+    "value": true
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "pass.pass_verdicts_robust_within_5pct",
+    "value": true
+  },
+  {
+    "experiment": "threshold_sensitivity",
+    "metric": "pass.no_pass_verdict_lost_within_10pct",
+    "value": true
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "feature_group",
+    "value": "seed_stability"
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "ss.n_seeds",
+    "value": 6
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "ss.n_stochastic_experiments",
+    "value": 9
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "ss.n_metrics_tracked",
+    "value": 63
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "ss.n_decision_items",
+    "value": 9
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "ss.decision_stability_frac",
+    "value": 1.0
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "ss.max_metric_cv",
+    "value": 0.38729833462074176
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "ss.median_metric_cv",
+    "value": 7.685862567039925e-05
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "ss.frac_metrics_cv_under_5pct",
+    "value": 0.9523809523809523
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "ss.n_high_cv_metrics",
+    "value": 3
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "ss.max_score_spread_pts",
+    "value": 0.054079840045986316
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "seed_stability.score_pct",
+    "value": 100.0
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "seed_stability.status",
+    "value": "PASS"
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "pass.all_decisions_seed_invariant",
+    "value": true
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "pass.all_scores_seed_invariant_within_3pts",
+    "value": true
+  },
+  {
+    "experiment": "seed_stability",
+    "metric": "pass.bulk_metrics_seed_stable",
+    "value": true
+  }
+]

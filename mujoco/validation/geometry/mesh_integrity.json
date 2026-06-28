@@ -1,0 +1,64 @@
+{
+  "feature_group": "mesh_integrity",
+  "per_mesh": [
+    {
+      "mesh": "wall_inner",
+      "n_vertices": 31770,
+      "n_faces": 63360,
+      "surface_area_m2": 6039.291,
+      "degenerate": 0,
+      "duplicate_verts": 0,
+      "aspect_p95": 6.29,
+      "edge_mean_m": 0.7351,
+      "bbox_x": 25.73,
+      "bbox_y": 350.78,
+      "bbox_z": 13.35
+    },
+    {
+      "mesh": "wall_outer",
+      "n_vertices": 31770,
+      "n_faces": 63360,
+      "surface_area_m2": 6366.94,
+      "degenerate": 0,
+      "duplicate_verts": 0,
+      "aspect_p95": 5.92,
+      "edge_mean_m": 0.7392,
+      "bbox_x": 26.03,
+      "bbox_y": 350.8,
+      "bbox_z": 13.65
+    },
+    {
+      "mesh": "floor",
+      "n_vertices": 1412,
+      "n_faces": 2820,
+      "surface_area_m2": 2728.599,
+      "degenerate": 0,
+      "duplicate_verts": 0,
+      "aspect_p95": 5.16,
+      "edge_mean_m": 1.7861,
+      "bbox_x": 24.07,
+      "bbox_y": 350.68,
+      "bbox_z": 8.32
+    },
+    {
+      "mesh": "sleeper",
+      "n_vertices": 40,
+      "n_faces": 76,
+      "surface_area_m2": 1.397,
+      "degenerate": 0,
+      "duplicate_verts": 0,
+      "aspect_p95": 12.84,
+      "edge_mean_m": 0.2401,
+      "bbox_x": 0.3,
+      "bbox_y": 1.95,
+      "bbox_z": 0.07
+    }
+  ],
+  "M2.total_degenerate": 0,
+  "M3.total_duplicate_verts": 0,
+  "M9.wall_thickness_mean_m": 0.15000000918755285,
+  "M9.wall_thickness_std_m": 4.067018429672708e-07,
+  "M9.wall_thickness_err_m": 3.3095418418225086e-07,
+  "mesh_integrity.score_pct": 100.0,
+  "mesh_integrity.status": "PASS"
+}

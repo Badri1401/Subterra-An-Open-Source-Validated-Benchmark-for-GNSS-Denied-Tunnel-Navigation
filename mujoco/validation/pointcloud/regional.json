@@ -1,0 +1,13 @@
+{
+  "feature_group": "pointcloud_regional",
+  "cloud": "synthetic_in_frame",
+  "Q12.n_bands": 12,
+  "Q12.err_mean_cm_overall": 2.520833333333333,
+  "Q12.err_cross_band_cv": 0.9854843754138064,
+  "Q12.coverage_min_pct": 100.0,
+  "Q12.coverage_mean_pct": 100.0,
+  "Q12.density_cross_band_cv": 0.031050294920736493,
+  "Q12.worst_band": 0,
+  "pointcloud_regional.score_pct": 98.33333333333334,
+  "pointcloud_regional.status": "PASS"
+}

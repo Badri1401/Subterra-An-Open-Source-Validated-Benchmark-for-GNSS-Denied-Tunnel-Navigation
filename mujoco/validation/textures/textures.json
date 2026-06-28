@@ -1,0 +1,23 @@
+{
+  "feature_group": "textures",
+  "TX1.wall_shape": [
+    1020,
+    1020,
+    3
+  ],
+  "TX1.wall_dtype": "uint8",
+  "TX2.wall_luminance_mean": 170.01283919992332,
+  "TX2.wall_luminance_std": 28.767816925953973,
+  "TX3.floor_reflectance_mean": 140.02813720703125,
+  "TX3.floor_reflectance_std": 4.3905313654075355,
+  "TX4.ref_radius_mean_m": 2.7823471426963806,
+  "TX4.ref_radius_min_m": 2.341902256011963,
+  "TX4.ref_radius_max_m": 3.0263328552246094,
+  "TX5.empty_bins": 0,
+  "TX5.gap_pct": 0.0,
+  "TX6.ref_diameter_m": 5.564694285392761,
+  "TX6.meta_diameter_m": 5.6529998779296875,
+  "TX6.diameter_consistency_m": 0.08830559253692627,
+  "textures.score_pct": 100.0,
+  "textures.status": "PASS"
+}

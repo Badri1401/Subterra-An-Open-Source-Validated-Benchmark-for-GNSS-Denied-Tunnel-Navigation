@@ -1,0 +1,14 @@
+cd /mnt/storage/mining_env_dataset_folder/rss
+source .venv/bin/activate
+
+# (re)build the combined scene
+python mujoco/scripts/build_b2_tunnel_scene.py
+
+# headless: animated GIF of the full walk-through
+python mujoco/run_b2_tunnel.py --gif mujoco/b2_tunnel.gif
+
+# interactive window (needs a display)
+python mujoco/run_b2_tunnel.py --viewer
+
+# faster fly-through + stills, smaller file
+python mujoco/run_b2_tunnel.py --gif mujoco/b2_tunnel.gif --speed 3 --snapshots 5 --downscale 2

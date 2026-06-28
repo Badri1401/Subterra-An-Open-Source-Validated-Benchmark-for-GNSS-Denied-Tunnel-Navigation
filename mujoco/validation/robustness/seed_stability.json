@@ -1,0 +1,40 @@
+{
+  "feature_group": "seed_stability",
+  "ss.n_seeds": 6,
+  "ss.seeds": [
+    20260531,
+    20261531,
+    20262531,
+    20263531,
+    20264531,
+    20265531
+  ],
+  "ss.n_stochastic_experiments": 9,
+  "ss.n_metrics_tracked": 63,
+  "ss.n_decision_items": 9,
+  "ss.decision_stability_frac": 1.0,
+  "ss.max_metric_cv": 0.38729833462074176,
+  "ss.median_metric_cv": 7.685862567039925e-05,
+  "ss.frac_metrics_cv_under_5pct": 0.9523809523809523,
+  "ss.n_high_cv_metrics": 3,
+  "ss.high_cv_metrics": [
+    {
+      "metric": "occupancy:O5.shell_components",
+      "cv": 0.38729833462074176
+    },
+    {
+      "metric": "registration_quality:Q13.max_recovery_rmse_m",
+      "cv": 0.166084993147922
+    },
+    {
+      "metric": "registration_quality:Q13.mean_recovery_rmse_m",
+      "cv": 0.166084993147922
+    }
+  ],
+  "ss.max_score_spread_pts": 0.054079840045986316,
+  "seed_stability.score_pct": 100.0,
+  "seed_stability.status": "PASS",
+  "pass.all_decisions_seed_invariant": true,
+  "pass.all_scores_seed_invariant_within_3pts": true,
+  "pass.bulk_metrics_seed_stable": true
+}

@@ -1,0 +1,20 @@
+{
+  "bag_path": "/mnt/storage/mining_env_dataset_folder/rss/dataset/Shield_tunnel1_gamma-001.bag",
+  "lidar_scans_read": 5427,
+  "lidar_pts_total": 128315535,
+  "voxel_pts_kept": 238967,
+  "voxel_m": 0.05,
+  "slab_pts": 18915729,
+  "forward_slab_m": 4.0,
+  "angle_bin_deg": 2.0,
+  "radius_percentile": 95.0,
+  "cross_section": {
+    "width_y_m": 5.6529998779296875,
+    "height_z_m": 6.361000061035156,
+    "top_arch_radius_m": 3.0263328552246094,
+    "floor_z_below_sensor_m": -2.436000108718872
+  },
+  "camera_frames_seen": 5427,
+  "camera_best_frame_idx": 5120,
+  "camera_best_sharpness": 209.9051971435547
+}

@@ -1,0 +1,21 @@
+{
+  "feature_group": "xyz_structure",
+  "D1.shell_voxel_count": 106028,
+  "D1.voxel_size_m": 0.25,
+  "D2.free_volume_m3": 7998.369305487232,
+  "D3.clearance_min_m": 2.268500253040568,
+  "D3.clearance_median_m": 2.271178727196151,
+  "D4.scale_checks": {
+    "long_axis_index": 1,
+    "long_axis_extent_m": 350.7820569999999,
+    "cross_extent_a_m": 25.733269000000064,
+    "cross_extent_b_m": 13.345832,
+    "nominal_diameter_m": 5.6529998779296875,
+    "nominal_height_m": 6.361000061035156
+  },
+  "D5.knn_outlier_pct": 0.0,
+  "D6.area_cv": 4.830931569021396e-06,
+  "D6.area_mean_m2": 23.11685445836883,
+  "xyz_structure.score_pct": 100.0,
+  "xyz_structure.status": "PASS"
+}

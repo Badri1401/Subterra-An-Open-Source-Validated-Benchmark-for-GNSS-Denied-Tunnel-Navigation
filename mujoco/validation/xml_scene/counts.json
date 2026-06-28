@@ -1,0 +1,18 @@
+{
+  "counts_by_class": {
+    "": 1,
+    "mesh": 4,
+    "box": 3,
+    "capsule": 4,
+    "sleeper": 586,
+    "fastener_base": 2344,
+    "fastener_clip": 2344,
+    "rail_foot": 704,
+    "rail_head": 704
+  },
+  "n_sleeper": 586,
+  "n_rail_L": 352,
+  "n_rail_R": 352,
+  "n_fastener_base": 2344,
+  "n_fastener_clip": 2344
+}

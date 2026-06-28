@@ -1,0 +1,19 @@
+{
+  "feature_group": "traversability",
+  "R1.width_min_m": 4.618242661701246,
+  "R1.width_median_m": 4.664749541505994,
+  "R2.height_min_m": 5.338154314433956,
+  "R2.height_median_m": 5.343160079525768,
+  "R3.n_bottlenecks": 0,
+  "R3.bottleneck_pct": 0.0,
+  "R4.min_turn_radius_m": 32.74571641267149,
+  "R4.max_curvature_1pm": 0.04015210106140216,
+  "R5.max_grade": 0.05275043588050643,
+  "R5.max_grade_pct": 5.275043588050643,
+  "R6.floor_roughness_m": 0.28902768807169416,
+  "R6.floor_step_max_m": 0.23318246505351148,
+  "pass.width_pct": 100.0,
+  "pass.height_pct": 100.0,
+  "traversability.score_pct": 80.0,
+  "traversability.status": "WARN"
+}
