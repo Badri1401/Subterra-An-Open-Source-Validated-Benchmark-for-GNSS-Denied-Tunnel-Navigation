@@ -1,61 +1,22 @@
-# ─────────────────────────────────────────────────────────────────────────────
-# Subterra — files that must never be tracked
-# ─────────────────────────────────────────────────────────────────────────────
-
 # Python
 __pycache__/
 *.py[cod]
 *.egg-info/
-.eggs/
-build/
-dist/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
-.coverage
-htmlcov/
-
-# Virtual environments
 .venv/
 venv/
-env/
 
-# Editor / IDE / OS
+# Editor / OS
 .vscode/
 .idea/
 *.swp
 .DS_Store
 .~lock.*#
 
-# Claude Code / local agent state
+# Local agent state
 .claude/
 
-# ─────────────────────────────────────────────────────────────────────────────
-# Large binaries that exceed GitHub's 100 MB limit (kept on disk, not tracked).
-# See docs/dataset.md for how to obtain the source rosbag.
-# ─────────────────────────────────────────────────────────────────────────────
+# Rosbags exceed GitHub's 100 MB / LFS 2 GB limits (see docs/dataset.md)
 *.bag
-mujoco/b2_tunnel.gif
-mujoco/b2_tunnel_snap*.png
-
-# Large, regenerable validation point-cloud artifacts (regenerate via
-# mujoco/validation/run_all.py)
-mujoco/validation/pointcloud/synthetic_cloud.npz
-mujoco/validation/pointcloud/surface_error.npz
-mujoco/validation/pointcloud/pointwise_validity_data.npz
-
-# ─────────────────────────────────────────────────────────────────────────────
-# Internal working notes / drafts (not part of the public release)
-# ─────────────────────────────────────────────────────────────────────────────
-CONTEXT.md
-GITHUB.md
-screenshot.png
-docs/screenshot.png
-docs/updates.md
-docs/geode_tunnel_paper_plan.md
-docs/geode_paper.pdf
-docs/document.txt
-docs/rss_workshop_dos_and_donts
-wall patern/
-*.docx
-*.odt

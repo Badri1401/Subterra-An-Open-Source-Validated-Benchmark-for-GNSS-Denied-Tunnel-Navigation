@@ -226,7 +226,15 @@ def plot_cross_section_cartesian(prof):
     ax.set_xlabel("y (m, lateral, +y=left)")
     ax.set_ylabel("z (m, vertical, +z=up)")
     ax.set_title("Cross-section: bore wall (LiDAR) + floor + HK MTR sleeper")
-    ax.legend(loc="upper right", fontsize=9)
+    # Legend placed BELOW the axes so it never overlaps the bore-wall profile.
+    ax.legend(
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.09),
+        ncol=2,
+        fontsize=9,
+        framealpha=0.95,
+        borderaxespad=0.0,
+    )
     ax.set_xlim(-3.5, 3.5)
     ax.set_ylim(-3, 3.5)
     _save(fig, "02_cross_section_cartesian.png")
