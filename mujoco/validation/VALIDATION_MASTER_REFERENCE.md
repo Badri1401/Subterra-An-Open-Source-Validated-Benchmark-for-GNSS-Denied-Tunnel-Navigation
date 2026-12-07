@@ -1037,7 +1037,7 @@ study to FAIL.
 **Root cause:** The tolerance gate was:
 
 ```python
-RECOVERY_TOL_M = 0.15   # original value (BUG)
+RECOVERY_TOL_M = 0.15  # original value (BUG)
 ```
 
 This gated whether a perturbed cloud was "recovered": `recovery_rmse < RECOVERY_TOL_M`.
@@ -1050,7 +1050,7 @@ seed-dependent verdicts.
 **Fix:**
 
 ```python
-RECOVERY_TOL_M = 0.25   # one coarse voxel = sampling.voxel_size_m (FIXED)
+RECOVERY_TOL_M = 0.25  # one coarse voxel = sampling.voxel_size_m (FIXED)
 ```
 
 The tolerance is now anchored to the suite's coarse voxel size (0.25 m from
@@ -1079,9 +1079,15 @@ set literal:
 
 ```python
 STOCHASTIC_GROUPS = {
-    "projections", "xyz_structure", "pointcloud_quality", "pointcloud_coverage",
-    "pointcloud_surface_error", "pointwise_validity", "pointcloud_regional",
-    "registration_quality", "occupancy",
+    "projections",
+    "xyz_structure",
+    "pointcloud_quality",
+    "pointcloud_coverage",
+    "pointcloud_surface_error",
+    "pointwise_validity",
+    "pointcloud_regional",
+    "registration_quality",
+    "occupancy",
 }
 ```
 

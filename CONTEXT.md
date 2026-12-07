@@ -113,13 +113,13 @@ physical environments or different coordinate frames.
 
 ```python
 from trajectory_analysis import (
-    parse_trajectory,     # str|Path → TrajectoryData
+    parse_trajectory,  # str|Path → TrajectoryData
     validate_trajectory,  # TrajectoryData → ValidationResult
-    plot_trajectory,      # (TrajectoryData, ValidationResult, out?) → Path
-    plot_overview,        # (List[Tuple[TrajectoryData, ValidationResult]], out?) → Path
-    discover_txt_files,   # str|Path → List[Path]
-    TrajectoryData,       # dataclass: timestamps, positions, quaternions, …
-    ValidationResult,     # dataclass: is_valid, errors, warnings, stats
+    plot_trajectory,  # (TrajectoryData, ValidationResult, out?) → Path
+    plot_overview,  # (List[Tuple[TrajectoryData, ValidationResult]], out?) → Path
+    discover_txt_files,  # str|Path → List[Path]
+    TrajectoryData,  # dataclass: timestamps, positions, quaternions, …
+    ValidationResult,  # dataclass: is_valid, errors, warnings, stats
 )
 ```
 
